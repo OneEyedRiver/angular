@@ -1,0 +1,8 @@
+/* Neon glow effects for GTA VI style */
+.neon-text {
+  text-shadow: 0 0 8px #ff00ff, 0 0 16px #ff00ff, 0 0 24px #ff00ff;
+}
+
+.neon-border {
+  box-shadow: 0 0 6px #ff00ff, 0 0 12px #8000ff, 0 0 24px #ff00ff;
+}

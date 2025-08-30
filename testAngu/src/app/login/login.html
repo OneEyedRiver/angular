@@ -1,0 +1,58 @@
+<div class="flex items-center justify-center min-h-screen bg-gradient-to-br from-red-900 via-black to-blue-900">
+  <div class="w-full max-w-sm p-8 rounded-2xl shadow-2xl bg-black/70 backdrop-blur-lg border border-pink-500/30">
+
+    <!-- GTA VI Title -->
+    <h2 class="text-4xl font-extrabold text-center mb-6 text-transparent bg-clip-text 
+               bg-gradient-to-r from-blue-500 via-purple-400 to-cyan-400 neon-text">
+      GTA VI Login
+    </h2>
+
+    <!-- Login Form -->
+    <form (ngSubmit)="onLogin()" #loginForm="ngForm" class="space-y-5">
+
+      <!-- Username -->
+      <div>
+        <label for="username" class="block text-sm font-medium text-pink-300">Username</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          [(ngModel)]="username"
+          required
+          placeholder="Enter Vice City name"
+          class="w-full px-4 py-2 mt-1 rounded-xl border border-blue-500/40 bg-black/70 
+                 text-white placeholder-gray-400 focus:outline-none focus:ring-2 
+                 focus:ring-blue-500 focus:border-blue-500 neon-border"
+        />
+      </div>
+
+      <!-- Password -->
+      <div>
+        <label for="password" class="block text-sm font-medium text-pink-300">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          [(ngModel)]="password"
+          required
+          placeholder="Enter secret code"
+          class="w-full px-4 py-2 mt-1 rounded-xl border border-purple-500/40 bg-black/70 
+                 text-white placeholder-gray-400 focus:outline-none focus:ring-2 
+                 focus:ring-purple-500 focus:border-purple-500 neon-border"
+        />
+      </div>
+
+      <!-- Login Button -->
+      <button
+        type="submit"
+        [disabled]="!loginForm.form.valid"
+        class="w-full py-2 px-4 rounded-xl font-bold text-lg tracking-wide
+               bg-gradient-to-r from-pink-500 via-purple-500 to-cyan-400
+               hover:from-cyan-400 hover:via-purple-500 hover:to-pink-500
+               text-white shadow-lg transition-all duration-300 neon-border
+               disabled:opacity-50 disabled:cursor-not-allowed ">
+        Enter Vice City
+      </button>
+    </form>
+  </div>
+</div>
